@@ -1,0 +1,976 @@
+2026-02-04T17:26:16.338Z [DEBUG] [init] configureGlobalMTLS starting
+2026-02-04T17:26:16.339Z [DEBUG] [init] configureGlobalMTLS complete
+2026-02-04T17:26:16.339Z [DEBUG] [init] configureGlobalAgents starting
+2026-02-04T17:26:16.339Z [DEBUG] [init] configureGlobalAgents complete
+2026-02-04T17:26:16.345Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-02-04T17:26:16.350Z [DEBUG] Loading plugin ddia-streaming-with-kinesis from source: "./skills/ddia-streaming-with-kinesis"
+2026-02-04T17:26:16.350Z [DEBUG] [ToolSearch:optimistic] mode=tst-auto, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-02-04T17:26:16.351Z [DEBUG] [STARTUP] Running setup()...
+2026-02-04T17:26:16.352Z [DEBUG] Loading skills from: managed=/etc/claude-code/.claude/skills, user=/root/.claude/skills, project=[]
+2026-02-04T17:26:16.353Z [DEBUG] Error log sink initialized
+2026-02-04T17:26:16.357Z [DEBUG] [STARTUP] setup() completed in 6ms
+2026-02-04T17:26:16.357Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-02-04T17:26:16.358Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, legacy commands: 0)
+2026-02-04T17:26:16.366Z [DEBUG] [Claude in Chrome] Extension not found in any browser
+2026-02-04T17:26:16.367Z [DEBUG] Using git SHA for ddia-streaming-with-kinesis@skill-marketplace-test: 29b2c80b31b0
+2026-02-04T17:26:16.367Z [DEBUG] Plugin ddia-streaming-with-kinesis@skill-marketplace-test version 29b2c80b31b0 already cached at /root/.claude/plugins/cache/skill-marketplace-test/ddia-streaming-with-kinesis/29b2c80b31b0
+2026-02-04T17:26:16.367Z [DEBUG] Copied local plugin ddia-streaming-with-kinesis to versioned cache: /root/.claude/plugins/cache/skill-marketplace-test/ddia-streaming-with-kinesis/29b2c80b31b0
+2026-02-04T17:26:16.368Z [DEBUG] Plugin ddia-streaming-with-kinesis has no entry.skills defined
+2026-02-04T17:26:16.369Z [DEBUG] Loading plugin document-skills from source: "./"
+2026-02-04T17:26:16.371Z [DEBUG] Using git SHA for document-skills@anthropic-agent-skills: a5bcdd7e58cd
+2026-02-04T17:26:16.371Z [DEBUG] Plugin document-skills@anthropic-agent-skills version a5bcdd7e58cd already cached at /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd
+2026-02-04T17:26:16.371Z [DEBUG] Copied local plugin document-skills to versioned cache: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd
+2026-02-04T17:26:16.371Z [DEBUG] Processing 4 skill paths for plugin document-skills
+2026-02-04T17:26:16.371Z [DEBUG] Checking skill path: ./skills/xlsx -> /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/xlsx (exists: true)
+2026-02-04T17:26:16.371Z [DEBUG] Checking skill path: ./skills/docx -> /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/docx (exists: true)
+2026-02-04T17:26:16.371Z [DEBUG] Checking skill path: ./skills/pptx -> /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/pptx (exists: true)
+2026-02-04T17:26:16.371Z [DEBUG] Checking skill path: ./skills/pdf -> /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/pdf (exists: true)
+2026-02-04T17:26:16.371Z [DEBUG] Found 4 valid skill paths for plugin document-skills, setting skillsPaths
+2026-02-04T17:26:16.372Z [DEBUG] Loading plugin example-skills from source: "./"
+2026-02-04T17:26:16.374Z [DEBUG] Using git SHA for example-skills@anthropic-agent-skills: a5bcdd7e58cd
+2026-02-04T17:26:16.374Z [DEBUG] Plugin example-skills@anthropic-agent-skills version a5bcdd7e58cd already cached at /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd
+2026-02-04T17:26:16.374Z [DEBUG] Copied local plugin example-skills to versioned cache: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd
+2026-02-04T17:26:16.375Z [DEBUG] Processing 12 skill paths for plugin example-skills
+2026-02-04T17:26:16.375Z [DEBUG] Checking skill path: ./skills/algorithmic-art -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/algorithmic-art (exists: true)
+2026-02-04T17:26:16.375Z [DEBUG] Checking skill path: ./skills/brand-guidelines -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/brand-guidelines (exists: true)
+2026-02-04T17:26:16.375Z [DEBUG] Checking skill path: ./skills/canvas-design -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/canvas-design (exists: true)
+2026-02-04T17:26:16.375Z [DEBUG] Checking skill path: ./skills/doc-coauthoring -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/doc-coauthoring (exists: true)
+2026-02-04T17:26:16.375Z [DEBUG] Checking skill path: ./skills/frontend-design -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/frontend-design (exists: true)
+2026-02-04T17:26:16.375Z [DEBUG] Checking skill path: ./skills/internal-comms -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/internal-comms (exists: true)
+2026-02-04T17:26:16.375Z [DEBUG] Checking skill path: ./skills/mcp-builder -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/mcp-builder (exists: true)
+2026-02-04T17:26:16.375Z [DEBUG] Checking skill path: ./skills/skill-creator -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/skill-creator (exists: true)
+2026-02-04T17:26:16.375Z [DEBUG] Checking skill path: ./skills/slack-gif-creator -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/slack-gif-creator (exists: true)
+2026-02-04T17:26:16.375Z [DEBUG] Checking skill path: ./skills/theme-factory -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/theme-factory (exists: true)
+2026-02-04T17:26:16.375Z [DEBUG] Checking skill path: ./skills/web-artifacts-builder -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/web-artifacts-builder (exists: true)
+2026-02-04T17:26:16.376Z [DEBUG] Checking skill path: ./skills/webapp-testing -> /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/webapp-testing (exists: true)
+2026-02-04T17:26:16.376Z [DEBUG] Found 12 valid skill paths for plugin example-skills, setting skillsPaths
+2026-02-04T17:26:16.376Z [DEBUG] Found 3 plugins (3 enabled, 0 disabled)
+2026-02-04T17:26:16.376Z [DEBUG] getPluginSkills: Processing 3 enabled plugins
+2026-02-04T17:26:16.376Z [DEBUG] Checking plugin ddia-streaming-with-kinesis: skillsPath=none, skillsPaths=0 paths
+2026-02-04T17:26:16.376Z [DEBUG] Checking plugin document-skills: skillsPath=exists, skillsPaths=4 paths
+2026-02-04T17:26:16.376Z [DEBUG] Attempting to load skills from plugin document-skills default skillsPath: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills
+2026-02-04T17:26:16.393Z [DEBUG] Plugin ddia-streaming-with-kinesis has commandsPaths: /root/.claude/plugins/cache/skill-marketplace-test/ddia-streaming-with-kinesis/29b2c80b31b0/
+2026-02-04T17:26:16.393Z [DEBUG] Checking commandPath /root/.claude/plugins/cache/skill-marketplace-test/ddia-streaming-with-kinesis/29b2c80b31b0/ - isDirectory: true, isFile: false
+2026-02-04T17:26:16.394Z [DEBUG] Registered 0 hooks from 3 plugins
+2026-02-04T17:26:16.394Z [DEBUG] Total plugin agents loaded: 0
+2026-02-04T17:26:16.394Z [DEBUG] Loaded 16 skills from plugin document-skills default directory
+2026-02-04T17:26:16.394Z [DEBUG] Attempting to load skills from plugin document-skills skillsPaths: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/xlsx, /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/docx, /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/pptx, /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/pdf
+2026-02-04T17:26:16.394Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/xlsx for plugin document-skills
+2026-02-04T17:26:16.394Z [DEBUG] Loaded 1 commands from plugin ddia-streaming-with-kinesis custom path: /root/.claude/plugins/cache/skill-marketplace-test/ddia-streaming-with-kinesis/29b2c80b31b0/
+2026-02-04T17:26:16.395Z [DEBUG] Total plugin commands loaded: 1
+2026-02-04T17:26:16.395Z [DEBUG] Loaded 0 skills from plugin document-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/xlsx
+2026-02-04T17:26:16.395Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/docx for plugin document-skills
+2026-02-04T17:26:16.395Z [DEBUG] Loaded 0 skills from plugin document-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/docx
+2026-02-04T17:26:16.395Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/pptx for plugin document-skills
+2026-02-04T17:26:16.395Z [DEBUG] Loaded 0 skills from plugin document-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/pptx
+2026-02-04T17:26:16.395Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/pdf for plugin document-skills
+2026-02-04T17:26:16.395Z [DEBUG] Loaded 0 skills from plugin document-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/pdf
+2026-02-04T17:26:16.396Z [DEBUG] Checking plugin example-skills: skillsPath=exists, skillsPaths=12 paths
+2026-02-04T17:26:16.396Z [DEBUG] Attempting to load skills from plugin example-skills default skillsPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills
+2026-02-04T17:26:16.404Z [DEBUG] Loaded 16 skills from plugin example-skills default directory
+2026-02-04T17:26:16.404Z [DEBUG] Attempting to load skills from plugin example-skills skillsPaths: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/algorithmic-art, /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/brand-guidelines, /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/canvas-design, /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/doc-coauthoring, /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/frontend-design, /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/internal-comms, /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/mcp-builder, /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/skill-creator, /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/slack-gif-creator, /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/theme-factory, /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/web-artifacts-builder, /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/webapp-testing
+2026-02-04T17:26:16.404Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/algorithmic-art for plugin example-skills
+2026-02-04T17:26:16.404Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/algorithmic-art
+2026-02-04T17:26:16.404Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/brand-guidelines for plugin example-skills
+2026-02-04T17:26:16.404Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/brand-guidelines
+2026-02-04T17:26:16.404Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/canvas-design for plugin example-skills
+2026-02-04T17:26:16.404Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/canvas-design
+2026-02-04T17:26:16.405Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/doc-coauthoring for plugin example-skills
+2026-02-04T17:26:16.405Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/doc-coauthoring
+2026-02-04T17:26:16.405Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/frontend-design for plugin example-skills
+2026-02-04T17:26:16.405Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/frontend-design
+2026-02-04T17:26:16.405Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/internal-comms for plugin example-skills
+2026-02-04T17:26:16.405Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/internal-comms
+2026-02-04T17:26:16.405Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/mcp-builder for plugin example-skills
+2026-02-04T17:26:16.405Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/mcp-builder
+2026-02-04T17:26:16.405Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/skill-creator for plugin example-skills
+2026-02-04T17:26:16.406Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/skill-creator
+2026-02-04T17:26:16.406Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/slack-gif-creator for plugin example-skills
+2026-02-04T17:26:16.406Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/slack-gif-creator
+2026-02-04T17:26:16.406Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/theme-factory for plugin example-skills
+2026-02-04T17:26:16.406Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/theme-factory
+2026-02-04T17:26:16.406Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/web-artifacts-builder for plugin example-skills
+2026-02-04T17:26:16.406Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/web-artifacts-builder
+2026-02-04T17:26:16.406Z [DEBUG] Loading from skillPath: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/webapp-testing for plugin example-skills
+2026-02-04T17:26:16.406Z [DEBUG] Loaded 0 skills from plugin example-skills custom path: /root/.claude/plugins/cache/anthropic-agent-skills/example-skills/a5bcdd7e58cd/skills/webapp-testing
+2026-02-04T17:26:16.406Z [DEBUG] Total plugin skills loaded: 32
+2026-02-04T17:26:16.407Z [DEBUG] getSkills returning: 0 skill dir commands, 32 plugin skills, 2 bundled skills
+2026-02-04T17:26:16.407Z [DEBUG] [STARTUP] Commands and agents loaded in 50ms
+2026-02-04T17:26:16.408Z [DEBUG] [STARTUP] Running showSetupScreens()...
+2026-02-04T17:26:16.409Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-02-04T17:26:16.422Z [DEBUG] [STARTUP] showSetupScreens() completed in 14ms
+2026-02-04T17:26:16.422Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-02-04T17:26:16.423Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-02-04T17:26:16.423Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-02-04T17:26:16.453Z [DEBUG] [STARTUP] MCP configs loaded in 108ms
+2026-02-04T17:26:16.455Z [DEBUG] All plugins already exist, skipping migration
+2026-02-04T17:26:16.456Z [DEBUG] [Reconnection] computeInitialTeamContext: No teammate context set (not a teammate)
+2026-02-04T17:26:16.459Z [DEBUG] Writing to temp file: /root/.claude.json.tmp.838.1770225976459
+2026-02-04T17:26:16.459Z [DEBUG] Preserving file permissions: 100644
+2026-02-04T17:26:16.459Z [DEBUG] Temp file written successfully, size: 1443 bytes
+2026-02-04T17:26:16.459Z [DEBUG] Applied original permissions to temp file
+2026-02-04T17:26:16.459Z [DEBUG] Renaming /root/.claude.json.tmp.838.1770225976459 to /root/.claude.json
+2026-02-04T17:26:16.460Z [DEBUG] File /root/.claude.json written atomically
+2026-02-04T17:26:16.462Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2026-02-04T17:26:16.462Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:26:16.462Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2026-02-04T17:26:16.462Z [DEBUG] Loaded 3 installed plugins from /root/.claude/plugins/installed_plugins.json
+2026-02-04T17:26:16.462Z [DEBUG] Initialized versioned plugins system with 3 plugins
+2026-02-04T17:26:16.463Z [DEBUG] [render] initLayout starting
+2026-02-04T17:26:16.463Z [DEBUG] Layout engine: yoga
+2026-02-04T17:26:16.612Z [DEBUG] [render] initLayout complete
+2026-02-04T17:26:16.629Z [DEBUG] [keybindings] KeybindingSetup initialized with 100 bindings, 0 warnings
+2026-02-04T17:26:16.704Z [DEBUG] High write ratio: blit=0, write=1017 (100.0% writes), screen=22x119
+2026-02-04T17:26:16.723Z [DEBUG] [keybindings] Skipping file watcher - user customization disabled
+2026-02-04T17:26:16.723Z [DEBUG] [REPL:mount] REPL mounted, disabled=false
+2026-02-04T17:26:16.741Z [DEBUG] Official marketplace auto-install skipped: already_attempted
+2026-02-04T17:26:16.743Z [DEBUG] performStartupChecks called
+2026-02-04T17:26:16.743Z [DEBUG] Starting background plugin installations
+2026-02-04T17:26:16.744Z [DEBUG] performBackgroundPluginInstallations called
+2026-02-04T17:26:16.747Z [DEBUG] [render] first ink render: 1466ms since process start
+2026-02-04T17:26:16.758Z [DEBUG] Watching for changes in setting files /root/.claude/settings.json...
+2026-02-04T17:26:16.848Z [DEBUG] Found 3 enabled plugins
+2026-02-04T17:26:16.848Z [DEBUG] All plugins already exist, skipping migration
+2026-02-04T17:26:16.848Z [DEBUG] Found 3 installed plugins (V2 format)
+2026-02-04T17:26:16.851Z [DEBUG] Loaded plugins - Enabled: 3, Disabled: 0, Commands: 1, Agents: 0, Errors: 0
+2026-02-04T17:26:16.851Z [DEBUG] Found 0 missing plugins (not installed):
+2026-02-04T17:26:16.851Z [DEBUG] Setting installation status: 0 marketplaces, 0 installable plugins, 0 uninstallable plugins
+2026-02-04T17:26:16.852Z [DEBUG] [claudeai-mcp] Checking gate (cached)...
+2026-02-04T17:26:16.852Z [DEBUG] [claudeai-mcp] Gate returned: false
+2026-02-04T17:26:16.852Z [DEBUG] [claudeai-mcp] Disabled via gate
+2026-02-04T17:26:16.863Z [DEBUG] Total LSP servers loaded: 0
+2026-02-04T17:26:16.863Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-02-04T17:26:16.863Z [DEBUG] LSP manager initialized with 0 servers
+2026-02-04T17:26:16.863Z [DEBUG] LSP server manager initialized successfully
+2026-02-04T17:26:16.863Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-02-04T17:26:16.875Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-02-04T17:26:16.877Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=/usr/lib/node_modules/@anthropic-ai/claude-code/vendor/ripgrep/x64-linux/rg)
+2026-02-04T17:26:16.883Z [DEBUG] High write ratio: blit=0, write=1017 (100.0% writes), screen=22x119
+2026-02-04T17:26:16.884Z [DEBUG] Full reset (scrollback changes): scrollbackRows=6, firstChangeY=5
+  prev: "│               ▐▛███▜▌              │ Recent activity                                                                │"
+  next: "│                                    │ Recent activity                                                                │"
+2026-02-04T17:26:16.891Z [DEBUG] Tool search disabled for model 'us.anthropic.claude-haiku-4-5-20251001-v1:0': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-04T17:26:16.924Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.d75; cc_entrypoint=cli;
+2026-02-04T17:26:16.928Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:16.928Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:16.929Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:16.983Z [DEBUG] Writing to temp file: /root/.claude.json.tmp.838.1770225976983
+2026-02-04T17:26:16.983Z [DEBUG] Preserving file permissions: 100644
+2026-02-04T17:26:16.984Z [DEBUG] Temp file written successfully, size: 1443 bytes
+2026-02-04T17:26:16.984Z [DEBUG] Applied original permissions to temp file
+2026-02-04T17:26:16.984Z [DEBUG] Renaming /root/.claude.json.tmp.838.1770225976983 to /root/.claude.json
+2026-02-04T17:26:16.984Z [DEBUG] File /root/.claude.json written atomically
+2026-02-04T17:26:17.001Z [DEBUG] Git remote URL: null
+2026-02-04T17:26:17.001Z [DEBUG] No git remote URL found
+2026-02-04T17:26:17.002Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2026-02-04T17:26:17.379Z [ERROR] API error (attempt 1/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:17.993Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:17.993Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:17.993Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:18.185Z [ERROR] API error (attempt 2/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:19.384Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:19.384Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:19.384Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:19.577Z [ERROR] API error (attempt 3/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:21.745Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:21.745Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:21.745Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:21.934Z [ERROR] API error (attempt 4/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:26.490Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:26.490Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:26.490Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:26.883Z [ERROR] API error (attempt 5/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:36.585Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:36.586Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:36.586Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:37.032Z [ERROR] API error (attempt 6/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:41.511Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-04T17:26:41.511Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-04T17:26:41.512Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-04T17:26:41.512Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-04T17:26:41.512Z [DEBUG] Sending 33 skills via attachment (initial, 33 total sent)
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "ddia-streaming-with-kinesis:29b2c80b31b0" (userFacingName="ddia-streaming-with-kinesis")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:algorithmic-art" (userFacingName="algorithmic-art")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:brand-guidelines" (userFacingName="brand-guidelines")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:canvas-design" (userFacingName="canvas-design")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:doc-coauthoring" (userFacingName="doc-coauthoring")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:docx" (userFacingName="docx")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:frontend-design" (userFacingName="frontend-design")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:internal-comms" (userFacingName="internal-comms")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:mcp-builder" (userFacingName="mcp-builder")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:pdf" (userFacingName="pdf")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:pptx" (userFacingName="pptx")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:skill-creator" (userFacingName="skill-creator")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:slack-gif-creator" (userFacingName="slack-gif-creator")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:theme-factory" (userFacingName="theme-factory")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:web-artifacts-builder" (userFacingName="web-artifacts-builder")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:webapp-testing" (userFacingName="webapp-testing")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "document-skills:xlsx" (userFacingName="xlsx")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "example-skills:algorithmic-art" (userFacingName="algorithmic-art")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "example-skills:brand-guidelines" (userFacingName="brand-guidelines")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "example-skills:canvas-design" (userFacingName="canvas-design")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "example-skills:doc-coauthoring" (userFacingName="doc-coauthoring")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "example-skills:docx" (userFacingName="docx")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "example-skills:frontend-design" (userFacingName="frontend-design")
+2026-02-04T17:26:41.513Z [DEBUG] Skill prompt: showing "example-skills:internal-comms" (userFacingName="internal-comms")
+2026-02-04T17:26:41.514Z [DEBUG] Skill prompt: showing "example-skills:mcp-builder" (userFacingName="mcp-builder")
+2026-02-04T17:26:41.514Z [DEBUG] Skill prompt: showing "example-skills:pdf" (userFacingName="pdf")
+2026-02-04T17:26:41.514Z [DEBUG] Skill prompt: showing "example-skills:pptx" (userFacingName="pptx")
+2026-02-04T17:26:41.514Z [DEBUG] Skill prompt: showing "example-skills:skill-creator" (userFacingName="skill-creator")
+2026-02-04T17:26:41.514Z [DEBUG] Skill prompt: showing "example-skills:slack-gif-creator" (userFacingName="slack-gif-creator")
+2026-02-04T17:26:41.514Z [DEBUG] Skill prompt: showing "example-skills:theme-factory" (userFacingName="theme-factory")
+2026-02-04T17:26:41.514Z [DEBUG] Skill prompt: showing "example-skills:web-artifacts-builder" (userFacingName="web-artifacts-builder")
+2026-02-04T17:26:41.514Z [DEBUG] Skill prompt: showing "example-skills:webapp-testing" (userFacingName="webapp-testing")
+2026-02-04T17:26:41.514Z [DEBUG] Skill prompt: showing "example-skills:xlsx" (userFacingName="xlsx")
+2026-02-04T17:26:41.515Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-02-04T17:26:41.515Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:26:41.516Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-02-04T17:26:41.516Z [DEBUG] FileHistory: Added snapshot for 5b0ab598-499a-4114-928d-e8bb7a3eb453, tracking 0 files
+2026-02-04T17:26:41.538Z [DEBUG] Writing to temp file: /root/.claude/todos/614cb5a5-b4dd-4fba-ba39-9d3f41e18945-agent-614cb5a5-b4dd-4fba-ba39-9d3f41e18945.json.tmp.838.1770226001538
+2026-02-04T17:26:41.538Z [DEBUG] Temp file written successfully, size: 2 bytes
+2026-02-04T17:26:41.538Z [DEBUG] Renaming /root/.claude/todos/614cb5a5-b4dd-4fba-ba39-9d3f41e18945-agent-614cb5a5-b4dd-4fba-ba39-9d3f41e18945.json.tmp.838.1770226001538 to /root/.claude/todos/614cb5a5-b4dd-4fba-ba39-9d3f41e18945-agent-614cb5a5-b4dd-4fba-ba39-9d3f41e18945.json
+2026-02-04T17:26:41.538Z [DEBUG] File /root/.claude/todos/614cb5a5-b4dd-4fba-ba39-9d3f41e18945-agent-614cb5a5-b4dd-4fba-ba39-9d3f41e18945.json written atomically
+2026-02-04T17:26:41.553Z [DEBUG] Writing to temp file: /root/.claude.json.tmp.838.1770226001553
+2026-02-04T17:26:41.553Z [DEBUG] Preserving file permissions: 100644
+2026-02-04T17:26:41.553Z [DEBUG] Temp file written successfully, size: 1520 bytes
+2026-02-04T17:26:41.553Z [DEBUG] Applied original permissions to temp file
+2026-02-04T17:26:41.553Z [DEBUG] Renaming /root/.claude.json.tmp.838.1770226001553 to /root/.claude.json
+2026-02-04T17:26:41.554Z [DEBUG] File /root/.claude.json written atomically
+2026-02-04T17:26:41.563Z [DEBUG] Tool search disabled for model 'us.anthropic.claude-haiku-4-5-20251001-v1:0': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-04T17:26:41.563Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.af2; cc_entrypoint=cli;
+2026-02-04T17:26:41.563Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:41.563Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:41.564Z [DEBUG] Total plugin output styles loaded: 0
+2026-02-04T17:26:41.564Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:41.573Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-02-04T17:26:41.579Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.593; cc_entrypoint=cli;
+2026-02-04T17:26:41.582Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:41.582Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:41.582Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:41.979Z [DEBUG] Successfully refreshed marketplace: claude-plugins-official
+2026-02-04T17:26:41.979Z [DEBUG] Plugin autoupdate: checking installed plugins
+2026-02-04T17:26:42.000Z [ERROR] API error (attempt 1/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:42.546Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:42.547Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:42.547Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:42.736Z [ERROR] API error (attempt 2/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:43.985Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:43.986Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:43.986Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:44.012Z [DEBUG] Stream started - received first chunk
+2026-02-04T17:26:44.182Z [ERROR] API error (attempt 3/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:46.187Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:46.188Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:46.188Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:46.382Z [ERROR] API error (attempt 4/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:46.799Z [DEBUG] High write ratio: blit=0, write=1174 (100.0% writes), screen=30x119
+2026-02-04T17:26:46.878Z [DEBUG] executePreToolHooks called for tool: Skill
+2026-02-04T17:26:46.878Z [DEBUG] Getting matching hook commands for PreToolUse with query: Skill
+2026-02-04T17:26:46.878Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:26:46.879Z [DEBUG] Matched 0 unique hooks for query "Skill" (0 before deduplication)
+2026-02-04T17:26:46.885Z [DEBUG] Writing to temp file: /root/.claude.json.tmp.838.1770226006885
+2026-02-04T17:26:46.885Z [DEBUG] Preserving file permissions: 100644
+2026-02-04T17:26:46.885Z [DEBUG] Temp file written successfully, size: 1620 bytes
+2026-02-04T17:26:46.885Z [DEBUG] Applied original permissions to temp file
+2026-02-04T17:26:46.885Z [DEBUG] Renaming /root/.claude.json.tmp.838.1770226006885 to /root/.claude.json
+2026-02-04T17:26:46.885Z [DEBUG] File /root/.claude.json written atomically
+2026-02-04T17:26:46.887Z [DEBUG] Metadata string for docx:
+2026-02-04T17:26:46.887Z [DEBUG] <command-message>docx</command-message>
+<command-name>/docx</command-name>
+<command-args>convert verify-behavior-with-tests.docx to markdown</command-args>
+2026-02-04T17:26:46.887Z [DEBUG] command-message tags in metadata: 1
+2026-02-04T17:26:46.887Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-04T17:26:46.888Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-04T17:26:46.888Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-04T17:26:46.888Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-04T17:26:46.889Z [DEBUG] processPromptSlashCommand creating 3 messages for docx
+2026-02-04T17:26:46.889Z [DEBUG] Message 1: <command-message>docx</command-message>
+<command-name>/docx</command-name>
+<command-args>convert verify-behavior-with-tests.docx to markdown</command-args>
+2026-02-04T17:26:46.889Z [DEBUG] Message 2 [META]: [{"type":"text","text":"Base directory for this skill: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/docx\n\n# DOCX creation, editing, and analysis\n\n## Overv
+2026-02-04T17:26:46.889Z [DEBUG] Message 3: [ATTACHMENT]
+2026-02-04T17:26:46.890Z [DEBUG] SkillTool returning 2 newMessages for skill docx
+2026-02-04T17:26:46.890Z [DEBUG] newMessage 1: [{"type":"text","text":"Base directory for this skill: /root/.claude/plugins/cache/anthropic-agent-skills/document-skills/a5bcdd7e58cd/skills/docx\n\n...
+2026-02-04T17:26:46.891Z [DEBUG] Getting matching hook commands for PostToolUse with query: Skill
+2026-02-04T17:26:46.891Z [DEBUG] Found 5 hook matchers in settings
+2026-02-04T17:26:46.891Z [DEBUG] Matched 0 unique hooks for query "Skill" (0 before deduplication)
+2026-02-04T17:26:46.892Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-04T17:26:46.892Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-04T17:26:46.892Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-04T17:26:46.892Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-04T17:26:46.893Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-02-04T17:26:46.896Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.593; cc_entrypoint=cli;
+2026-02-04T17:26:46.898Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:46.898Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:46.898Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:49.122Z [DEBUG] Stream started - received first chunk
+2026-02-04T17:26:50.931Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:50.931Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:50.931Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:51.124Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-02-04T17:26:51.125Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-02-04T17:26:51.125Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:26:51.125Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-04T17:26:51.130Z [DEBUG] tree-sitter: WASM files not found
+2026-02-04T17:26:51.133Z [DEBUG] Tool search disabled for model 'us.anthropic.claude-haiku-4-5-20251001-v1:0': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-04T17:26:51.133Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.727; cc_entrypoint=cli;
+2026-02-04T17:26:51.134Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:51.134Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:51.134Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:51.143Z [DEBUG] High write ratio: blit=0, write=1366 (100.0% writes), screen=36x119
+2026-02-04T17:26:51.337Z [ERROR] API error (attempt 5/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:51.573Z [ERROR] API error (attempt 1/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:52.168Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:52.168Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:52.168Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:52.369Z [ERROR] API error (attempt 2/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:53.608Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:53.609Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:53.609Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:53.801Z [ERROR] API error (attempt 3/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:56.198Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:56.198Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:56.199Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:56.457Z [ERROR] API error (attempt 4/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:26:56.635Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:26:56.635Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:26:56.635Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:26:56.831Z [ERROR] API error (attempt 7/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:27:01.034Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:27:01.034Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:27:01.034Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:27:01.143Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:27:01.143Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:27:01.143Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:27:01.429Z [ERROR] API error (attempt 6/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:27:01.557Z [ERROR] API error (attempt 5/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:27:10.240Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:27:10.240Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:27:10.240Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:27:10.645Z [ERROR] API error (attempt 6/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:27:19.307Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:27:19.307Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:27:19.308Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:27:19.702Z [ERROR] API error (attempt 7/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:27:27.306Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:27:27.306Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:27:27.306Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:27:27.734Z [ERROR] API error (attempt 7/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:27:33.347Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:27:33.348Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:27:33.348Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:27:33.741Z [ERROR] API error (attempt 8/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:27:53.036Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:27:53.036Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:27:53.036Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:27:53.491Z [ERROR] API error (attempt 8/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:28:02.568Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:28:02.568Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:28:02.568Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:28:03.053Z [ERROR] API error (attempt 8/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:28:12.636Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:28:12.636Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:28:12.636Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:28:13.034Z [ERROR] API error (attempt 9/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:28:26.084Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:28:26.084Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:28:26.084Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:28:26.473Z [ERROR] API error (attempt 9/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:28:35.558Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:28:35.558Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:28:35.558Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:28:35.951Z [ERROR] API error (attempt 9/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:28:52.338Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:28:52.338Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:28:52.338Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:28:52.742Z [ERROR] API error (attempt 10/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:06.311Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:29:06.312Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:29:06.312Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:29:06.719Z [ERROR] API error (attempt 10/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:08.108Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:29:08.108Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:29:08.108Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:29:08.302Z [ERROR] API error (attempt 10/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:28.214Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:29:28.214Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:29:28.214Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:29:28.623Z [ERROR] API error (attempt 11/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:28.646Z [ERROR] Error in non-streaming fallback: 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:40.811Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:29:40.811Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:29:40.811Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:29:41.224Z [ERROR] API error (attempt 11/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:41.224Z [ERROR] Error in non-streaming fallback: 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:42.619Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:29:42.619Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:29:42.619Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:29:42.862Z [ERROR] API error (attempt 11/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:42.862Z [ERROR] Error in non-streaming fallback: 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:42.898Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2026-02-04T17:29:42.899Z [DEBUG] Looking for shell config file: /root/.bashrc
+2026-02-04T17:29:42.899Z [DEBUG] Snapshots directory: /root/.claude/shell-snapshots
+2026-02-04T17:29:42.900Z [DEBUG] Creating snapshot at: /root/.claude/shell-snapshots/snapshot-bash-1770226182899-1lcu27.sh
+2026-02-04T17:29:42.900Z [DEBUG] Shell binary exists: true
+2026-02-04T17:29:42.900Z [DEBUG] Execution timeout: 10000ms
+2026-02-04T17:29:42.933Z [DEBUG] Shell snapshot created successfully (1764 bytes)
+2026-02-04T17:29:42.935Z [DEBUG] No session environment scripts found
+2026-02-04T17:29:42.961Z [DEBUG] Bash tool error (91ms): Shell command failed
+2026-02-04T17:29:42.963Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: Bash
+2026-02-04T17:29:42.963Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:29:42.963Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-04T17:29:42.964Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-04T17:29:42.965Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-04T17:29:42.965Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-04T17:29:42.965Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-04T17:29:42.966Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-02-04T17:29:42.971Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.593; cc_entrypoint=cli;
+2026-02-04T17:29:42.972Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:29:42.973Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:29:42.973Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:29:45.161Z [DEBUG] Stream started - received first chunk
+2026-02-04T17:29:47.789Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-02-04T17:29:47.790Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-02-04T17:29:47.790Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:29:47.790Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-04T17:29:47.793Z [DEBUG] Tool search disabled for model 'us.anthropic.claude-haiku-4-5-20251001-v1:0': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-04T17:29:47.793Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.727; cc_entrypoint=cli;
+2026-02-04T17:29:47.794Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:29:47.794Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:29:47.794Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:29:47.803Z [DEBUG] High write ratio: blit=0, write=1686 (100.0% writes), screen=43x119
+2026-02-04T17:29:48.197Z [ERROR] API error (attempt 1/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:48.771Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:29:48.771Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:29:48.771Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:29:48.952Z [ERROR] API error (attempt 2/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:49.989Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:29:49.989Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:29:49.989Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:29:50.182Z [ERROR] API error (attempt 3/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:52.202Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:29:52.202Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:29:52.202Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:29:52.391Z [ERROR] API error (attempt 4/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:29:56.453Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:29:56.453Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:29:56.453Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:29:56.856Z [ERROR] API error (attempt 5/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:30:06.585Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:30:06.585Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:30:06.585Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:30:06.972Z [ERROR] API error (attempt 6/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:30:26.073Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:30:26.073Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:30:26.073Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:30:26.527Z [ERROR] API error (attempt 7/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:31:05.544Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:31:05.545Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:31:05.545Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:31:05.954Z [ERROR] API error (attempt 8/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:31:43.259Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:31:43.259Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:31:43.259Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:31:43.742Z [ERROR] API error (attempt 9/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:32:21.256Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:32:21.257Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:32:21.257Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:32:21.650Z [ERROR] API error (attempt 10/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:00.324Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:00.325Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:00.325Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:00.801Z [ERROR] API error (attempt 11/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:00.802Z [ERROR] Error in non-streaming fallback: 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:00.875Z [DEBUG] Bash tool error (66ms): Shell command failed
+2026-02-04T17:33:00.876Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: Bash
+2026-02-04T17:33:00.876Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:33:00.876Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-04T17:33:00.877Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-04T17:33:00.877Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-04T17:33:00.877Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-04T17:33:00.877Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-04T17:33:00.879Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-02-04T17:33:00.883Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.593; cc_entrypoint=cli;
+2026-02-04T17:33:00.884Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:00.884Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:00.885Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:02.780Z [DEBUG] Stream started - received first chunk
+2026-02-04T17:33:04.734Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-02-04T17:33:04.735Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-02-04T17:33:04.735Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:33:04.735Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-04T17:33:04.739Z [DEBUG] Tool search disabled for model 'us.anthropic.claude-haiku-4-5-20251001-v1:0': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-04T17:33:04.739Z [DEBUG] Tool search disabled for model 'us.anthropic.claude-haiku-4-5-20251001-v1:0': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-04T17:33:04.739Z [DEBUG] Tool search disabled for model 'us.anthropic.claude-haiku-4-5-20251001-v1:0': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-04T17:33:04.739Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.727; cc_entrypoint=cli;
+2026-02-04T17:33:04.739Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:04.739Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:04.739Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.727; cc_entrypoint=cli;
+2026-02-04T17:33:04.739Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:04.739Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:04.739Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.727; cc_entrypoint=cli;
+2026-02-04T17:33:04.739Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:04.740Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:04.740Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:04.740Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:04.740Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:04.752Z [DEBUG] High write ratio: blit=0, write=2130 (100.0% writes), screen=53x119
+2026-02-04T17:33:05.147Z [ERROR] API error (attempt 1/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:05.151Z [ERROR] API error (attempt 1/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:05.163Z [ERROR] API error (attempt 1/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:05.664Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:05.664Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:05.664Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:05.711Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:05.711Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:05.711Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:05.760Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:05.760Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:05.760Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:05.849Z [ERROR] API error (attempt 2/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:05.897Z [ERROR] API error (attempt 2/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:05.982Z [ERROR] API error (attempt 2/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:06.901Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:06.901Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:06.901Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:06.905Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:06.905Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:06.906Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:07.092Z [ERROR] API error (attempt 3/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:07.093Z [ERROR] API error (attempt 3/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:07.198Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:07.199Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:07.199Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:07.392Z [ERROR] API error (attempt 3/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:09.145Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:09.145Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:09.145Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:09.334Z [ERROR] API error (attempt 4/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:09.372Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:09.372Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:09.372Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:09.459Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:09.459Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:09.459Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:09.565Z [ERROR] API error (attempt 4/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:09.643Z [ERROR] API error (attempt 4/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:13.659Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:13.659Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:13.660Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:13.767Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:13.767Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:13.767Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:14.091Z [ERROR] API error (attempt 5/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:14.190Z [ERROR] API error (attempt 5/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:14.437Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:14.437Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:14.438Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:14.626Z [ERROR] API error (attempt 5/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:22.304Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:22.305Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:22.305Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:22.739Z [ERROR] API error (attempt 6/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:23.313Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:23.313Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:23.313Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:23.508Z [ERROR] API error (attempt 6/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:23.956Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:23.956Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:23.957Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:24.144Z [ERROR] API error (attempt 6/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:39.036Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:39.036Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:39.036Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:39.471Z [ERROR] API error (attempt 7/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:40.939Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:40.939Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:40.939Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:41.121Z [ERROR] API error (attempt 7/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:33:41.858Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:33:41.859Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:33:41.859Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:33:42.048Z [ERROR] API error (attempt 7/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:34:14.619Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:34:14.619Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:34:14.619Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:34:15.017Z [ERROR] API error (attempt 8/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:34:18.418Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:34:18.418Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:34:18.418Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:34:18.612Z [ERROR] API error (attempt 8/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:34:20.719Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:34:20.719Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:34:20.719Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:34:20.907Z [ERROR] API error (attempt 8/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:34:47.746Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:34:47.746Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:34:47.746Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:34:48.138Z [ERROR] API error (attempt 9/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:34:53.845Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:34:53.845Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:34:53.845Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:34:54.263Z [ERROR] API error (attempt 9/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:34:55.181Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:34:55.181Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:34:55.181Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:34:55.386Z [ERROR] API error (attempt 9/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:35:21.317Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:35:21.317Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:35:21.317Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:35:21.798Z [ERROR] API error (attempt 10/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:35:29.415Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:35:29.415Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:35:29.415Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:35:29.793Z [ERROR] API error (attempt 10/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:35:32.169Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:35:32.169Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:35:32.169Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:35:32.359Z [ERROR] API error (attempt 10/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:35:57.345Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:35:57.345Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:35:57.345Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:35:57.769Z [ERROR] API error (attempt 11/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:35:57.769Z [ERROR] Error in non-streaming fallback: 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:08.097Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:08.098Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:08.098Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:08.513Z [ERROR] API error (attempt 11/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:08.513Z [ERROR] Error in non-streaming fallback: 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:08.926Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:08.926Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:08.926Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:09.113Z [ERROR] API error (attempt 11/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:09.114Z [ERROR] Error in non-streaming fallback: 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:09.157Z [DEBUG] Tool search disabled for model 'us.anthropic.claude-haiku-4-5-20251001-v1:0': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-04T17:36:09.158Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.cff; cc_entrypoint=cli;
+2026-02-04T17:36:09.158Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:09.158Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:09.158Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:09.168Z [DEBUG] Persisted tool result to /root/.claude/projects/-root-app/614cb5a5-b4dd-4fba-ba39-9d3f41e18945/tool-results/toolu_bdrk_015jJe6fR22oUnwm3igbzhC3.txt (165.6KB)
+2026-02-04T17:36:09.169Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-02-04T17:36:09.169Z [DEBUG] Found 5 hook matchers in settings
+2026-02-04T17:36:09.169Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-04T17:36:09.169Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-04T17:36:09.170Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-04T17:36:09.170Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-04T17:36:09.170Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-04T17:36:09.171Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-02-04T17:36:09.173Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.593; cc_entrypoint=cli;
+2026-02-04T17:36:09.174Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:09.174Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:09.175Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:28.880Z [ERROR] API error (attempt 1/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:29.387Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:29.388Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:29.388Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:29.921Z [ERROR] API error (attempt 2/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:30.791Z [DEBUG] Stream started - received first chunk
+2026-02-04T17:36:31.143Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:31.143Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:31.143Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:31.646Z [ERROR] API error (attempt 3/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:33.649Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:33.650Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:33.650Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:34.160Z [ERROR] API error (attempt 4/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:37.975Z [DEBUG] executePreToolHooks called for tool: Write
+2026-02-04T17:36:37.976Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2026-02-04T17:36:37.976Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:36:37.976Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2026-02-04T17:36:37.980Z [DEBUG] FileHistory: Tracked file modification for /root/app/convert_to_md.py
+2026-02-04T17:36:38.001Z [DEBUG] High write ratio: blit=0, write=2587 (100.0% writes), screen=62x119
+2026-02-04T17:36:38.002Z [DEBUG] [lspRecommendation] Looking for LSP plugins for .py
+2026-02-04T17:36:38.028Z [DEBUG] Writing to temp file: /root/app/convert_to_md.py.tmp.838.1770226598028
+2026-02-04T17:36:38.028Z [DEBUG] Temp file written successfully, size: 2193 bytes
+2026-02-04T17:36:38.028Z [DEBUG] Renaming /root/app/convert_to_md.py.tmp.838.1770226598028 to /root/app/convert_to_md.py
+2026-02-04T17:36:38.029Z [DEBUG] File /root/app/convert_to_md.py written atomically
+2026-02-04T17:36:38.030Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2026-02-04T17:36:38.030Z [DEBUG] Found 5 hook matchers in settings
+2026-02-04T17:36:38.031Z [DEBUG] Matched 1 unique hooks for query "Write" (1 before deduplication)
+2026-02-04T17:36:38.034Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-04T17:36:38.034Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-04T17:36:38.034Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-04T17:36:38.034Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-04T17:36:38.036Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-02-04T17:36:38.039Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.593; cc_entrypoint=cli;
+2026-02-04T17:36:38.041Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:38.041Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:38.041Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:38.048Z [DEBUG] [binaryCheck] Binary 'pyright-langserver' not found
+2026-02-04T17:36:38.048Z [DEBUG] [lspRecommendation] Skipping pyright-lsp@claude-plugins-official (binary 'pyright-langserver' not found)
+2026-02-04T17:36:39.138Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:39.138Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:39.138Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:39.628Z [ERROR] API error (attempt 5/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:40.104Z [DEBUG] Stream started - received first chunk
+2026-02-04T17:36:41.149Z [DEBUG] High write ratio: blit=0, write=2937 (100.0% writes), screen=77x119
+2026-02-04T17:36:41.221Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-02-04T17:36:41.222Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-02-04T17:36:41.222Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:36:41.222Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-04T17:36:41.224Z [DEBUG] Tool search disabled for model 'us.anthropic.claude-haiku-4-5-20251001-v1:0': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-04T17:36:41.224Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.727; cc_entrypoint=cli;
+2026-02-04T17:36:41.224Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:41.224Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:41.224Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:41.428Z [ERROR] API error (attempt 1/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:41.984Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:41.984Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:41.984Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:42.173Z [ERROR] API error (attempt 2/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:43.420Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:43.420Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:43.420Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:43.607Z [ERROR] API error (attempt 3/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:45.656Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:45.656Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:45.656Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:45.850Z [ERROR] API error (attempt 4/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:49.100Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:49.100Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:49.100Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:49.608Z [ERROR] API error (attempt 6/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:50.376Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:50.376Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:50.376Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:50.568Z [ERROR] API error (attempt 5/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:36:59.450Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:36:59.451Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:36:59.451Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:36:59.863Z [ERROR] API error (attempt 6/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:37:08.327Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:37:08.327Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:37:08.327Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:37:09.035Z [ERROR] API error (attempt 7/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:37:16.224Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:37:16.224Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:37:16.224Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:37:16.616Z [ERROR] API error (attempt 7/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:37:44.892Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:37:44.892Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:37:44.892Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:37:45.618Z [ERROR] API error (attempt 8/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:37:50.920Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:37:50.921Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:37:50.921Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:37:51.337Z [ERROR] API error (attempt 8/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:38:22.195Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:38:22.195Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:38:22.195Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:38:22.900Z [ERROR] API error (attempt 9/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:38:28.031Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:38:28.031Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:38:28.031Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:38:28.469Z [ERROR] API error (attempt 9/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:38:59.907Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:38:59.907Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:38:59.907Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:00.688Z [ERROR] API error (attempt 10/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:04.651Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:04.651Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:04.651Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:04.828Z [ERROR] API error (attempt 10/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:35.467Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:35.467Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:35.467Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:36.205Z [ERROR] API error (attempt 11/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:36.206Z [ERROR] Error in non-streaming fallback: 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:38.796Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:38.796Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:38.796Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:38.978Z [ERROR] API error (attempt 11/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:38.978Z [ERROR] Error in non-streaming fallback: 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:39.045Z [DEBUG] Tool search disabled for model 'us.anthropic.claude-haiku-4-5-20251001-v1:0': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-04T17:39:39.045Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.4da; cc_entrypoint=cli;
+2026-02-04T17:39:39.046Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:39.046Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:39.047Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-02-04T17:39:39.047Z [DEBUG] Found 5 hook matchers in settings
+2026-02-04T17:39:39.047Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-04T17:39:39.047Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:39.048Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-04T17:39:39.048Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-04T17:39:39.048Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-04T17:39:39.048Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-04T17:39:39.050Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-02-04T17:39:39.052Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.593; cc_entrypoint=cli;
+2026-02-04T17:39:39.054Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:39.054Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:39.054Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:39.235Z [ERROR] API error (attempt 1/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:39.838Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:39.838Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:39.838Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:40.062Z [ERROR] API error (attempt 2/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:41.224Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:41.224Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:41.224Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:41.391Z [DEBUG] Stream started - received first chunk
+2026-02-04T17:39:41.410Z [ERROR] API error (attempt 3/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:42.226Z [DEBUG] executePreToolHooks called for tool: Read
+2026-02-04T17:39:42.226Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-02-04T17:39:42.226Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:39:42.226Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-02-04T17:39:42.252Z [DEBUG] High write ratio: blit=0, write=3023 (100.0% writes), screen=79x119
+2026-02-04T17:39:43.130Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-02-04T17:39:43.130Z [DEBUG] Found 5 hook matchers in settings
+2026-02-04T17:39:43.131Z [DEBUG] Matched 1 unique hooks for query "Read" (1 before deduplication)
+2026-02-04T17:39:43.133Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-04T17:39:43.133Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-04T17:39:43.133Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-04T17:39:43.133Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-04T17:39:43.134Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-02-04T17:39:43.136Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.593; cc_entrypoint=cli;
+2026-02-04T17:39:43.138Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:43.138Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:43.138Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:43.419Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:43.419Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:43.420Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:43.611Z [ERROR] API error (attempt 4/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:45.359Z [DEBUG] Stream started - received first chunk
+2026-02-04T17:39:47.591Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-02-04T17:39:47.591Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-02-04T17:39:47.591Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:39:47.591Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-04T17:39:47.615Z [DEBUG] High write ratio: blit=0, write=3078 (100.0% writes), screen=82x119
+2026-02-04T17:39:47.621Z [DEBUG] Tool search disabled for model 'us.anthropic.claude-haiku-4-5-20251001-v1:0': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-02-04T17:39:47.621Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.849; cc_entrypoint=cli;
+2026-02-04T17:39:47.621Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:47.621Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:47.622Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-02-04T17:39:47.622Z [DEBUG] Found 5 hook matchers in settings
+2026-02-04T17:39:47.622Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-02-04T17:39:47.622Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:47.622Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-02-04T17:39:47.622Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-02-04T17:39:47.623Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-02-04T17:39:47.623Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-02-04T17:39:47.624Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-02-04T17:39:47.626Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.593; cc_entrypoint=cli;
+2026-02-04T17:39:47.627Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:47.627Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:47.628Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:47.844Z [ERROR] API error (attempt 1/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:48.045Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:48.045Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:48.045Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:48.229Z [ERROR] API error (attempt 5/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:48.371Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:48.371Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:48.371Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:48.554Z [ERROR] API error (attempt 2/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:49.622Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:49.622Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:49.622Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:49.830Z [ERROR] API error (attempt 3/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:50.495Z [DEBUG] Stream started - received first chunk
+2026-02-04T17:39:52.251Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:52.251Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:52.252Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:52.436Z [ERROR] API error (attempt 4/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:54.842Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2026-02-04T17:39:54.842Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:39:54.842Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-02-04T17:39:54.843Z [DEBUG] Auto tool search disabled: 0 tokens (threshold: 20000, 10% of context) [source: query]
+2026-02-04T17:39:54.846Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.31.593; cc_entrypoint=cli;
+2026-02-04T17:39:54.847Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:54.847Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:54.848Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:54.863Z [DEBUG] Writing to temp file: /root/.claude.json.tmp.838.1770226794863
+2026-02-04T17:39:54.863Z [DEBUG] Preserving file permissions: 100644
+2026-02-04T17:39:54.863Z [DEBUG] Temp file written successfully, size: 1669 bytes
+2026-02-04T17:39:54.863Z [DEBUG] Applied original permissions to temp file
+2026-02-04T17:39:54.863Z [DEBUG] Renaming /root/.claude.json.tmp.838.1770226794863 to /root/.claude.json
+2026-02-04T17:39:54.863Z [DEBUG] File /root/.claude.json written atomically
+2026-02-04T17:39:54.867Z [DEBUG] Writing to temp file: /root/.claude.json.tmp.838.1770226794867
+2026-02-04T17:39:54.867Z [DEBUG] Preserving file permissions: 100644
+2026-02-04T17:39:54.867Z [DEBUG] Temp file written successfully, size: 1707 bytes
+2026-02-04T17:39:54.867Z [DEBUG] Applied original permissions to temp file
+2026-02-04T17:39:54.867Z [DEBUG] Renaming /root/.claude.json.tmp.838.1770226794867 to /root/.claude.json
+2026-02-04T17:39:54.867Z [DEBUG] File /root/.claude.json written atomically
+2026-02-04T17:39:56.990Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:56.991Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:56.991Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:57.185Z [ERROR] API error (attempt 5/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:39:57.304Z [DEBUG] Stream started - received first chunk
+2026-02-04T17:39:57.544Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:39:57.545Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:39:57.545Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:39:57.733Z [ERROR] API error (attempt 6/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:40:06.465Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:40:06.465Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:40:06.465Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:40:06.868Z [ERROR] API error (attempt 6/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:40:07.562Z [DEBUG] Forked agent [prompt_suggestion] received message: type=assistant
+2026-02-04T17:40:07.565Z [DEBUG] Getting matching hook commands for SubagentStop with query:
+2026-02-04T17:40:07.565Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:40:07.565Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-02-04T17:40:07.565Z [DEBUG] Forked agent [prompt_suggestion] finished: 1 messages, types=[assistant], totalUsage: input=0 output=506 cacheRead=0 cacheCreate=0
+2026-02-04T17:40:15.460Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:40:15.460Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:40:15.460Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:40:15.863Z [ERROR] API error (attempt 7/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:40:26.629Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:40:26.629Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:40:26.629Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:40:27.029Z [ERROR] API error (attempt 7/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:40:48.540Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:40:48.540Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:40:48.540Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:40:48.943Z [ERROR] API error (attempt 8/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:40:54.860Z [DEBUG] Getting matching hook commands for Notification with query: idle_prompt
+2026-02-04T17:40:54.861Z [DEBUG] Found 0 hook matchers in settings
+2026-02-04T17:40:54.861Z [DEBUG] Matched 0 unique hooks for query "idle_prompt" (0 before deduplication)
+2026-02-04T17:41:05.270Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:41:05.270Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:41:05.270Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:41:05.658Z [ERROR] API error (attempt 8/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:41:26.039Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:41:26.039Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:41:26.039Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:41:26.443Z [ERROR] API error (attempt 9/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:41:39.906Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:41:39.906Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:41:39.906Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:41:40.352Z [ERROR] API error (attempt 9/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:42:04.731Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:42:04.731Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:42:04.731Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:42:05.168Z [ERROR] API error (attempt 10/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:42:19.152Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:42:19.152Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:42:19.152Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:42:19.819Z [ERROR] API error (attempt 10/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:42:41.705Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:42:41.705Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:42:41.705Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:42:42.120Z [ERROR] API error (attempt 11/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:42:42.121Z [ERROR] Error in non-streaming fallback: 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:42:53.259Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-02-04T17:42:53.259Z [DEBUG] [API:auth] OAuth token check starting
+2026-02-04T17:42:53.259Z [DEBUG] [API:auth] OAuth token check complete
+2026-02-04T17:42:53.666Z [ERROR] API error (attempt 11/11): 403 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T17:42:53.666Z [ERROR] Error in non-streaming fallback: 403 Model access is denied due to IAM user or service role is not authorized to perform the required AWS Marketplace actions (aws-marketplace:ViewSubscriptions, aws-marketplace:Subscribe) to enable access to this model. Refer to the Amazon Bedrock documentation for further details. Your AWS Marketplace subscription for this model cannot be completed at this time. If you recently fixed this issue, try again after 2 minutes.
+2026-02-04T18:11:15.367Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-02-04T18:11:18.793Z [DEBUG] [render] initLayout starting
+2026-02-04T18:11:18.793Z [DEBUG] [render] initLayout complete
+2026-02-04T18:11:48.913Z [DEBUG] High write ratio: blit=0, write=3443 (100.0% writes), screen=107x80
+2026-02-04T18:11:48.951Z [DEBUG] High write ratio: blit=0, write=3443 (100.0% writes), screen=107x80
+2026-02-04T18:11:48.968Z [DEBUG] [render] first ink render: 2733688ms since process start
+2026-02-04T18:11:49.036Z [DEBUG] FileHistory: Making snapshot for message 9dffdcb2-467e-42d7-ab23-cb5e40a7b553
+2026-02-04T18:11:49.036Z [DEBUG] FileHistory: Missing tracked file: convert_to_md.py
+2026-02-04T18:11:49.036Z [DEBUG] FileHistory: Added snapshot for 9dffdcb2-467e-42d7-ab23-cb5e40a7b553, tracking 1 files
+2026-02-04T18:11:49.052Z [DEBUG] High write ratio: blit=0, write=4191 (100.0% writes), screen=110x119
+2026-02-04T18:11:49.070Z [DEBUG] Writing to temp file: /root/.claude.json.tmp.838.1770228709070
+2026-02-04T18:11:49.070Z [DEBUG] Preserving file permissions: 100644
+2026-02-04T18:11:49.070Z [DEBUG] Temp file written successfully, size: 1732 bytes
+2026-02-04T18:11:49.070Z [DEBUG] Applied original permissions to temp file
+2026-02-04T18:11:49.070Z [DEBUG] Renaming /root/.claude.json.tmp.838.1770228709070 to /root/.claude.json
+2026-02-04T18:11:49.070Z [DEBUG] File /root/.claude.json written atomically
+2026-02-04T18:11:49.072Z [DEBUG] Writing to temp file: /root/.claude.json.tmp.838.1770228709072
+2026-02-04T18:11:49.072Z [DEBUG] Preserving file permissions: 100644
+2026-02-04T18:11:49.072Z [DEBUG] Temp file written successfully, size: 1757 bytes
+2026-02-04T18:11:49.072Z [DEBUG] Applied original permissions to temp file
+2026-02-04T18:11:49.072Z [DEBUG] Renaming /root/.claude.json.tmp.838.1770228709072 to /root/.claude.json
+2026-02-04T18:11:49.072Z [DEBUG] File /root/.claude.json written atomically
